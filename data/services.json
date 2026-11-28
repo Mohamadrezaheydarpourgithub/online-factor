@@ -1830,6 +1830,11 @@
         "id": "srv-mvi5glkf962pn",
         "title": "عقد قرداد بیمه",
         "price": 380000
+      },
+      {
+        "id": "srv-mx0lyyxkagjkm",
+        "title": "هزینه انجام خدمات غیر حضوری",
+        "price": 65000
       }
     ]
   },
