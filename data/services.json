@@ -1,5 +1,36 @@
 [
   {
+    "id": "cat-mx1xcui7hae9b",
+    "title": "سامانه ثبت من",
+    "items": [
+      {
+        "id": "srv-mx1xcui7waacr",
+        "title": "ثبت نام اولیه",
+        "price": 185000,
+        "custom": true
+      },
+      {
+        "id": "srv-mx1xcui7mwbux",
+        "title": "درخواست گواهی مالکیت",
+        "price": 50000,
+        "custom": true
+      },
+      {
+        "id": "srv-mx1xcui7v4gnz",
+        "title": "پرداخت اینترنتی",
+        "price": 35000,
+        "custom": true
+      },
+      {
+        "id": "srv-mx1xcui7200ng",
+        "title": "پرینت نتیجه نهایی",
+        "price": 21000,
+        "custom": true
+      }
+    ],
+    "custom": true
+  },
+  {
     "id": "cat-mx03k9b8jmu2x",
     "title": "آزمون صلاحیت حرفه ای پرستاری",
     "items": [
