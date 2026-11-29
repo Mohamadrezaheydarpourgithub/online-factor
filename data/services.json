@@ -26,6 +26,12 @@
         "title": "پرینت نتیجه نهایی",
         "price": 21000,
         "custom": true
+      },
+      {
+        "id": "srv-mx1xe70klseew",
+        "title": "ورود به سامانه",
+        "price": 50000,
+        "custom": true
       }
     ],
     "custom": true
