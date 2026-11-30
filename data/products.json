@@ -1,5 +1,30 @@
 [
   {
+    "id": "mx353h5hmf1zb",
+    "name": "خودکار رنگی",
+    "categoryId": "pcat-stationery",
+    "price": 65000,
+    "quantity": 14,
+    "image": "",
+    "variants": [],
+    "colors": [
+      {
+        "name": "سبز",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "آبی",
+        "hex": "#2563eb"
+      },
+      {
+        "name": "قرمز",
+        "hex": "#dc2626"
+      }
+    ],
+    "description": "",
+    "isSpecialOffer": false
+  },
+  {
     "id": "mx1wqxgp42a0w",
     "name": "پوشه دکمه دار پلاستیکی A5 پاپکو",
     "categoryId": "pcat-stationery",
