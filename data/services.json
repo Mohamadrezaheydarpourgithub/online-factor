@@ -676,6 +676,12 @@
         "title": "ایجاد رزومه کاری  اطلاعت مختصر",
         "price": 70000,
         "custom": true
+      },
+      {
+        "id": "srv-mx4dp59rw1fa9",
+        "title": "ایجاد رزومه حرفه ای",
+        "price": 300000,
+        "custom": true
       }
     ],
     "custom": true
