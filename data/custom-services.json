@@ -279,11 +279,11 @@
     },
     {
       "id": "cat-mwdjlo0odopf8",
-      "title": "انتقال فایل به ازای هر گیگ",
+      "title": "انتقال فایل",
       "items": [
         {
           "id": "srv-mwdjlo0ozo3dz",
-          "title": "انتقال فایل",
+          "title": "انتقال فایل به ازای هر گیگ",
           "price": 18400,
           "custom": true
         }
