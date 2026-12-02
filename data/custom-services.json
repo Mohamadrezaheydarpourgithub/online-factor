@@ -1,6 +1,37 @@
 {
   "newCategories": [
     {
+      "id": "cat-mx6d42y80ces3",
+      "title": "ثبت نام وام بانک کشاوزی",
+      "items": [
+        {
+          "id": "srv-mx6d42y81eesd",
+          "title": "ثبت نام 6 مرحله ای",
+          "price": 360000,
+          "custom": true
+        },
+        {
+          "id": "srv-mx6d42y88y945",
+          "title": "تایید ضامن",
+          "price": 150000,
+          "custom": true
+        },
+        {
+          "id": "srv-mx6d42y8rsehr",
+          "title": "بازیابی رمز عبور",
+          "price": 61000,
+          "custom": true
+        },
+        {
+          "id": "srv-mx6d42y8dyap2",
+          "title": "بارگزاری مدارک 2 عدد",
+          "price": 68000,
+          "custom": true
+        }
+      ],
+      "custom": true
+    },
+    {
       "id": "cat-mx1xcui7hae9b",
       "title": "سامانه ثبت من",
       "items": [
