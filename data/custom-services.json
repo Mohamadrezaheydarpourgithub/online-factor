@@ -279,12 +279,18 @@
     },
     {
       "id": "cat-mwdjlo0odopf8",
-      "title": "انتقال فایل",
+      "title": "ارسال و انتقال فایل",
       "items": [
         {
           "id": "srv-mwdjlo0ozo3dz",
           "title": "انتقال فایل به ازای هر گیگ",
           "price": 18400,
+          "custom": true
+        },
+        {
+          "id": "srv-mx5tmejqgnq1j",
+          "title": "ارسال فایل در شبکه اجتماعی",
+          "price": 21400,
           "custom": true
         }
       ],
