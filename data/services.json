@@ -1,5 +1,30 @@
 [
   {
+    "id": "cat-mxdd2mjn4olbx",
+    "title": "ثبت نام عمومی بدون سر دسته",
+    "items": [
+      {
+        "id": "srv-mxdd2mjn10bka",
+        "title": "ثبت نام اولیه",
+        "price": 184000,
+        "custom": true
+      },
+      {
+        "id": "srv-mxdd2mjng3gtb",
+        "title": "هر جدول اضافه",
+        "price": 35200,
+        "custom": true
+      },
+      {
+        "id": "srv-mxdd3lnmkvuyg",
+        "title": "آماده سازی تصویر جهت ارسال",
+        "price": 7000,
+        "custom": true
+      }
+    ],
+    "custom": true
+  },
+  {
     "id": "cat-mx6d42y80ces3",
     "title": "ثبت نام وام بانک کشاوزی",
     "items": [
