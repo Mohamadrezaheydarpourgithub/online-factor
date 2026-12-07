@@ -20,6 +20,18 @@
         "title": "آماده سازی تصویر جهت ارسال",
         "price": 7000,
         "custom": true
+      },
+      {
+        "id": "srv-mxdd4a1abw8ta",
+        "title": "پرداخت هزینه اینترنتی",
+        "price": 30400,
+        "custom": true
+      },
+      {
+        "id": "srv-mxdd50854r9fj",
+        "title": "ورود به سامانه",
+        "price": 50000,
+        "custom": true
       }
     ],
     "custom": true
