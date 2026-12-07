@@ -33,6 +33,18 @@
           "title": "ورود به سامانه",
           "price": 50000,
           "custom": true
+        },
+        {
+          "id": "srv-mxdd63b7jjynz",
+          "title": "بارگزاری 1 تصویر",
+          "price": 61000,
+          "custom": true
+        },
+        {
+          "id": "srv-mxdd6qozzvjf4",
+          "title": "بارگزاری بیشتر از 1 تصور",
+          "price": 7000,
+          "custom": true
         }
       ],
       "custom": true
