@@ -44,6 +44,18 @@
         "title": "بارگزاری بیشتر از 1 تصور",
         "price": 7000,
         "custom": true
+      },
+      {
+        "id": "srv-mxdd7yurd7uiy",
+        "title": "اسکن مدارک تا سایز A4",
+        "price": 14600,
+        "custom": true
+      },
+      {
+        "id": "srv-mxdd7yurcjvwt",
+        "title": "اسکن مدارک تا سایز A3",
+        "price": 29400,
+        "custom": true
       }
     ],
     "custom": true
@@ -290,6 +302,12 @@
         "id": "srv-mwnb80h7ea6xx",
         "title": "جدول اضافه",
         "price": 35200,
+        "custom": true
+      },
+      {
+        "id": "srv-mxdd92qwuy5sf",
+        "title": "پرینت نتیجه نهایی",
+        "price": 21000,
         "custom": true
       }
     ],
