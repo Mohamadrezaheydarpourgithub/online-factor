@@ -56,6 +56,12 @@
         "title": "اسکن مدارک تا سایز A3",
         "price": 29400,
         "custom": true
+      },
+      {
+        "id": "srv-mxddb2i2o22em",
+        "title": "پرینت برگ اضافه",
+        "price": 11000,
+        "custom": true
       }
     ],
     "custom": true
@@ -308,6 +314,12 @@
         "id": "srv-mxdd92qwuy5sf",
         "title": "پرینت نتیجه نهایی",
         "price": 21000,
+        "custom": true
+      },
+      {
+        "id": "srv-mxddalif5vk7z",
+        "title": "پرینت برگ اضافه",
+        "price": 11000,
         "custom": true
       }
     ],
