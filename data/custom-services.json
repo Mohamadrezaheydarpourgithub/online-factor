@@ -383,6 +383,12 @@
           "title": "مبلغ دلخواه 250000",
           "price": 250000,
           "custom": true
+        },
+        {
+          "id": "srv-mxer1vp4bwe0v",
+          "title": "مبلغ دلخواه 200",
+          "price": 200,
+          "custom": true
         }
       ],
       "custom": true
