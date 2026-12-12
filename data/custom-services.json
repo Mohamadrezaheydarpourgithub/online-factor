@@ -63,6 +63,12 @@
           "title": "پرینت برگ اضافه",
           "price": 11000,
           "custom": true
+        },
+        {
+          "id": "srv-mxk5afh5hzkur",
+          "title": "پرینت نتیجه",
+          "price": 21000,
+          "custom": true
         }
       ],
       "custom": true
