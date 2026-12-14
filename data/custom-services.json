@@ -401,6 +401,12 @@
           "title": "مبلغ دلخواه 400",
           "price": 400,
           "custom": true
+        },
+        {
+          "id": "srv-mxn31waq2epas",
+          "title": "مبلغ دلخواه 2000",
+          "price": 2000,
+          "custom": true
         }
       ],
       "custom": true
