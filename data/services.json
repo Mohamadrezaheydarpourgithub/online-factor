@@ -412,6 +412,12 @@
         "title": "مبلغ دلخواه 2000",
         "price": 3000,
         "custom": true
+      },
+      {
+        "id": "srv-mxpvgfm5n250a",
+        "title": "مبلغ دلخواه 600000",
+        "price": 600000,
+        "custom": true
       }
     ],
     "custom": true
