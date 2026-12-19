@@ -1642,6 +1642,12 @@
           "title": "فیلم",
           "price": 8000,
           "custom": true
+        },
+        {
+          "id": "srv-mxufw40xijl3k",
+          "title": "سریال دانلود اختصاصی",
+          "price": 10000,
+          "custom": true
         }
       ],
       "custom": true
